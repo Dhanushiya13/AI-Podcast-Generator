@@ -12,11 +12,11 @@
         304,
         224
       ],
-      "id": "1f0eb0f3-0070-4488-aa9a-368d4d45d3a1",
+      "id": "ADD ID",
       "name": "Groq Chat Model",
       "credentials": {
         "groqApi": {
-          "id": "CgS6Fbq1DSjw28LK",
+          "id": "ADD ID",
           "name": "Groq account"
         }
       }
@@ -52,7 +52,7 @@
           "parameters": [
             {
               "name": "api-key",
-              "value": "ap2_0b62b8ef-fe90-46ea-9493-307735fb39ab"
+              "value": "ADD API KEY"
             }
           ]
         },
@@ -113,7 +113,7 @@
       ],
       "id": "9f85e09a-8e23-4c01-a187-ebc10d5b42ac",
       "name": "Webhook",
-      "webhookId": "46fa06a0-3c7c-4a1b-9550-7b0fa647b495"
+      "webhookId": "ADD ID"
     },
     {
       "parameters": {
@@ -187,7 +187,7 @@
       ]
     }
   },
-  "active": true,
+  "active": false,
   "settings": {
     "executionOrder": "v1",
     "binaryMode": "separate"
@@ -195,7 +195,7 @@
   "versionId": "6c78e329-b69a-4b7f-91fd-3563732544ca",
   "meta": {
     "templateCredsSetupCompleted": true,
-    "instanceId": "aa481f1b114b5c4c9e0b7873a3960c8c4b8658ae4b1c4ac09f8417e6f5d3de3a"
+
   },
   "id": "sY8KH9JL2qbNtfb4",
   "tags": []
