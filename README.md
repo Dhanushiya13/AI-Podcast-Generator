@@ -7,12 +7,6 @@ Zero recording. Zero editing. Just AI.
 
 ---
 
-## 🚀 Live Demo
-
-👉 [ai-podcast-generator.netlify.app](https://ai-podcast-generator.netlify.app)
-
----
-
 ## 📌 What It Does
 
 - 🌐 User types any topic in the web interface
